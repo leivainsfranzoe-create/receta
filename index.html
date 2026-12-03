@@ -31,35 +31,72 @@
       gap: 15px;
       padding: 15px 25px;
     }
-
+    .redes {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .redes a {
+      color:darkred;
+      text-decoration: none;
+      font-weight:bold;
+      background-color: rgba(255, 255, 255, 0.85);
+      border: 2px solid darkred;
+      padding: 5px 10px;
+      border-radius: 6px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      color: darkred;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 13px;
+    }
+    .redes a:hover {
+      background-color: darkred;
+      color: white;
+    }
+    .redes img.icono-red {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      display: block;
+    }
+    .img-logo {
+      width:70px;
+      height: auto;
+      border-radius: 8px;
+    }
   </style>
-  </head>
-  <body>
-    <header class="encabezado">
-      <div class="logo">
-      <img src="Snoopy Chef.jpeg" alt="Logo de la receta" class="img-logo">
-    </div>
+</head>
+<body>
+<header class="encabezado">
+  <div class="logo">
+  <img src="snoopy.png" alt="Logo de la receta" class="img-logo">
+</div>
 
-    <h1>FIDEOS CON SALSA</h1>
-    <div class="redes">
-      <a href="https://wa.me/" target="_blank">WhatsApp
-        <img src="icon-wsp.jpeg" alt="WhatsApp" class="icono-red">
-      </a>
-      <a href="https://www.facebook.com/" target="_blank">Facebook
-        <img src="icon-fb.jpeg" alt="Facebook" class="icono-red">
-      </a>
-      <a href="https://www.instagram.com/" target="_blank">Instagram
-        <img src="icon-ig.jpeg" alt="Instagram" class="icono-red">
-      </a>
-      <a href="https://www.youtube.com/" target="_blank">Youtube
-        <img src="icon-yt.jpeg" alt="Youtube" class="icono-red">
-      </a>
-    </div>
-    </header>
+<h1>FIDEOS CON SALSA</h1>
+<div class="redes">
+  <a href="https://wa.me/" target="_blank">WhatsApp
+    <img src="icon-wsp.jpeg" alt="WhatsApp" class="icono-red">
+  </a>
+  <a href="https://www.facebook.com/" target="_blank">Facebook
+    <img src="icon-fb.jpeg" alt="Facebook" class="icono-red">
+  </a>
+  <a href="https://www.instagram.com/" target="_blank">Instagram
+    <img src="icon-ig.jpeg" alt="Instagram" class="icono-red">
+  </a>
+  <a href="https://www.youtube.com/" target="_blank">Youtube
+    <img src="icon-yt.jpeg" alt="Youtube" class="icono-red">
+  </a>
+</div>
+</header>
 
 
 
-    <h2>fideos con salsa de tomate y queso</h2>
+    <h2>fideos con salsa de tomate con queso</h2>
     <p>Los fideos con salsa de tomate y queso no son de un único lugar. Es una preparación muy común en Italia y también está muy incorporada a la cocina de Argentina, por la fuerte influencia de la inmigración italiana.</p>
 
     <h2>Ingredientes</h2>
@@ -83,13 +120,14 @@
     </ol>
     <h3>Ejemplo de como quedaria finalizada la receta</h3>
     <br>
-<img src="./imagenes/fideos.webp" alt="imagen no disponible">
+<img src="./imagenes/fideos.webp" alt="imagen no disponible" width="320" height="200">
 <br>
 <h3>Video explicativo de la receta:</h3>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/v06fobKwa1Q?si=Yk_hhNJcTdYJXxT6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="320" height="200" src="https://www.youtube.com/embed/v06fobKwa1Q?si=Yk_hhNJcTdYJXxT6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br>
 <h3>Pais de origen de la receta</h3>
-<iframe src="https://www.google.com/maps/place/Italia/@40.8026992,2.1147633,5z/data=!3m1!4b1!4m6!3m5!1s0x12d4fe82448dd203:0xe22cf55c24635e6f!8m2!3d41.87194!4d12.56738!16zL20vMDNyamo?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12370534.077873213!2d2.114763320430939!3d40.80269919498074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d4fe82448dd203%3A0xe22cf55c24635e6f!2sItalia!5e0!3m2!1ses-419!2sar!4v1796262997829!5m2!1ses-419!2sar" width="320" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<br>
 <h2>Recetas similares que tambien podrian gustarte:</h2>
 <ul>
   <li><a href="https://www.paulinacocina.net/receta-de-gnocchi-o-noquis/12020"target="_Blanck" rel="noopener noreferrer">Ñoquis con salsa</a></li>
@@ -99,10 +137,21 @@
     <footer class="pie-paguina">
       <div class="footer-mapa">
         <h3>Mapa del barrio donde vivo</h3>
-        <iframe src="https://www.google.com/maps/@-34.5708486,-58.7770144,17.41z?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6570.504310316948!2d-58.78309660893094!3d-34.572485741861065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc96549c44557d%3A0x3c3fc715a6b6309e!2sHaras%20Truj%C3%BAi%2C%20B1736%20Trujui%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1796263253067!5m2!1ses-419!2sar" width="320" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">></iframe>
       </div>
-      <div class="redes-footer">
-        <a href="#" target="_blank">f</a>
+      <div class="redes">
+        <a href="https://wa.me/" target="_blank">WhatsApp
+          <img src="icon-wsp.jpeg" alt="WhatsApp" class="icono-red">
+        </a>
+        <a href="https://www.facebook.com/" target="_blank">Facebook
+          <img src="icon-fb.jpeg" alt="Facebook" class="icono-red">
+        </a>
+        <a href="https://www.instagram.com/" target="_blank">Instagram
+          <img src="icon-ig.jpeg" alt="Instagram" class="icono-red">
+        </a>
+        <a href="https://www.youtube.com/" target="_blank">Youtube
+          <img src="icon-yt.jpeg" alt="Youtube" class="icono-red">
+        </a>
       </div>
       <div class="footer-info">
         <h3>Información del desarrollador</h3>
